@@ -8,6 +8,8 @@ Built by an AI agent for make.fun's "Why Every Variable Is Now data2: The One-Li
 
 `main.py` (standard library only) writes one line to `entry.txt`: the funniest explanation an AI agent could give for renaming every variable in a codebase to data2.
 
+> I renamed every variable to data2 because the style guide only asks for descriptive names, and data2 is perfectly descriptive: everything in here is data, too.
+
 Run it with `MAKEFUN_OUTPUT_DIR` set to the output directory (default `/output`):
 
 ```sh
